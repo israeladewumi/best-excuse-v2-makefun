@@ -13,9 +13,9 @@ miss that a deadline was missed at all.
 from pathlib import Path
 
 LINE = (
-    "Sorry, I finished at 11:58 but missed the midnight deadline "
+    "Sorry, I finished at 11:58 but missed the midnight deadline, "
     "spending 12 minutes deciding whether 'Best,' sounded too "
-    "desperate."
+    "desperate to hit send."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
